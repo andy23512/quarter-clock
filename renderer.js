@@ -3,7 +3,7 @@ const ctx = canvas.getContext('2d');
 
 const SIZE = canvas.width;
 const CENTER = SIZE / 2;
-const RADIUS = CENTER - 4;
+const RADIUS = CENTER - 2;
 
 const BLACK = '#000000';
 const GREEN = '#2ecc71';
@@ -55,7 +55,7 @@ function draw() {
   // 中央の文字(休息中のみ)
   if (resting) {
     ctx.fillStyle = WHITE;
-    ctx.font = 'bold 22px sans-serif';
+    ctx.font = 'bold 11px sans-serif';
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
     ctx.fillText('休息中', CENTER, CENTER);
@@ -64,11 +64,11 @@ function draw() {
   // 分針
   const angle = minuteToAngle(minute);
   ctx.strokeStyle = WHITE;
-  ctx.lineWidth = 4;
+  ctx.lineWidth = 2;
   ctx.lineCap = 'round';
   ctx.beginPath();
   ctx.moveTo(CENTER, CENTER);
-  ctx.lineTo(CENTER + Math.cos(angle) * (RADIUS - 8), CENTER + Math.sin(angle) * (RADIUS - 8));
+  ctx.lineTo(CENTER + Math.cos(angle) * (RADIUS - 4), CENTER + Math.sin(angle) * (RADIUS - 4));
   ctx.stroke();
 }
 

@@ -38,7 +38,7 @@ npm run package
 | 項目 | 位置 |
 | --- | --- |
 | 透明度（預設 `0.5`） | `main.js` 的 `OPACITY` |
-| 視窗大小（預設 `240`） | `main.js` 的 `SIZE`，以及 `index.html` 中 canvas 的 `width` / `height` |
+| 視窗大小（預設 `120`） | `main.js` 的 `SIZE`，以及 `index.html` 中 canvas 的 `width` / `height` |
 | 休息時間範圍 | `renderer.js` 的 `REST_RANGES` |
 | 顏色 | `renderer.js` 的 `BLACK` / `GREEN` / `WHITE` |
 

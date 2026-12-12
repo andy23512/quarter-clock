@@ -2,7 +2,7 @@ const { app, BrowserWindow, Menu, ipcMain, screen } = require('electron');
 const fs = require('fs');
 const path = require('path');
 
-const SIZE = 240;
+const SIZE = 120;
 const OPACITY = 0.5;
 
 const statePath = () => path.join(app.getPath('userData'), 'window-state.json');
